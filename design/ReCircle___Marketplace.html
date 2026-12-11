@@ -1,0 +1,476 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace — ReCircle</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c563d70dca43af06===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C1ECD4',
+        'on-primary-container': '#002114',
+        'secondary': '#526259',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#D5E7DB',
+        'on-secondary-container': '#101E17',
+        'tertiary': '#A23E18',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFDBCF',
+        'on-tertiary-container': '#390C00',
+        'accent': '#C85A32',
+        'success': '#274E3D',
+        'on-success': '#FFFFFF',
+        'success-container': '#CFFBE2',
+        'on-success-container': '#002114',
+        'warning': '#822801',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDBCF',
+        'on-warning-container': '#390C00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#FBF9F6',
+        'on-background': '#1B1C1A',
+        'surface': '#FBF9F6',
+        'surface-dim': '#DBDAD7',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F3F0',
+        'surface-container': '#EFEEEB',
+        'surface-container-high': '#EAE8E5',
+        'surface-container-highest': '#E4E2DF',
+        'on-surface': '#1B1C1A',
+        'surface-variant': '#DDE4DE',
+        'on-surface-variant': '#414844',
+        'outline': '#717973',
+        'outline-variant': '#C1C8C2',
+        'inverse-surface': '#30312F',
+        'inverse-on-surface': '#F2F0ED',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Rubik"', 'sans-serif'],
+        'headline': ['"Rubik"', 'sans-serif'],
+        'title': ['"Rubik"', 'sans-serif'],
+        'body': ['"Sora"', 'sans-serif'],
+        'label': ['"Sora"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&amp;family=Sora:wght@400;500;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col pb-20 md:pb-0">
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../landing/Landing.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-full pr-2">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary text-on-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+              <path d="M3 3v5h5"></path>
+              <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path>
+              <path d="M16 16h5v5"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-title-lg text-on-surface whitespace-nowrap" data-design-text-token="title-lg">ReCircle</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-1">
+          <a href="../landing/Landing.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">Home</a>
+          <a href="../list-waste/ListWaste.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">List Waste</a>
+          <a href="../marketplace/Marketplace.html" aria-current="page" class="px-3 py-1.5 rounded-full bg-primary text-on-primary text-label-md whitespace-nowrap">Marketplace</a>
+          <a href="../pickup-tracking/PickupTracking.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">Tracking</a>
+          <a href="../innovation-hub/InnovationHub.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">Innovation</a>
+          <a href="../impact-dashboard/ImpactDashboard.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">Impact</a>
+          <a href="../rewards/Rewards.html" class="px-3 py-1.5 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface text-label-md whitespace-nowrap transition-colors duration-state-change">Rewards</a>
+        </nav>
+
+        <div class="relative flex items-center gap-gutter-sm shrink-0">
+          <label for="role-switcher" class="sr-only">Active role</label>
+          <div class="inline-flex items-center gap-1.5 pl-3 pr-2 py-1.5 rounded-full bg-secondary-container text-on-secondary-container border border-outline-variant">
+            <span class="material-symbols-outlined text-label-lg" aria-hidden="true">person</span>
+            <select id="role-switcher" class="bg-transparent border-0 py-0 pl-0 pr-6 text-label-md font-body text-on-secondary-container focus:ring-0 cursor-pointer">
+              <option value="generator">Waste Generator</option>
+              <option value="collector">Collector / Recycler</option>
+              <option value="innovator">Innovator / Upcycler</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1200px] w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Material Marketplace</h1>
+          <p class="text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Claim sorted local materials for recycling or upcycling.</p>
+        </div>
+        <a href="../list-waste/ListWaste.html" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary text-label-lg hover:bg-success transition-colors duration-state-change self-start sm:self-auto whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span>List waste</span>
+        </a>
+      </div>
+
+      <!-- Filter Bar -->
+      <section aria-label="Material filters" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-md md:p-gutter-lg mb-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm" id="type-filters">
+          <button type="button" data-filter-type="all" class="filter-chip px-4 py-2 rounded-full bg-primary text-on-primary text-label-md transition-colors duration-state-change">All</button>
+          <button type="button" data-filter-type="plastic" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">Plastic</button>
+          <button type="button" data-filter-type="paper" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">Paper</button>
+          <button type="button" data-filter-type="ewaste" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">E-waste</button>
+          <button type="button" data-filter-type="metal" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">Metal</button>
+          <button type="button" data-filter-type="organic" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">Organic</button>
+          <button type="button" data-filter-type="textile" class="filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change">Textile</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-center pt-gutter-xs border-t border-outline-variant">
+          <label class="flex items-center justify-between gap-gutter-sm bg-surface-container-lowest border border-outline-variant rounded-md px-3 py-2">
+            <span class="text-label-sm text-on-surface-variant whitespace-nowrap">Quantity</span>
+            <select id="qty-filter" class="bg-transparent border-0 py-0 text-label-md text-on-surface focus:ring-0">
+              <option value="all">Any weight</option>
+              <option value="small">Under 25 kg</option>
+              <option value="medium">25 – 50 kg</option>
+              <option value="large">50+ kg</option>
+            </select>
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-sm bg-surface-container-lowest border border-outline-variant rounded-md px-3 py-2">
+            <span class="text-label-sm text-on-surface-variant whitespace-nowrap">Distance</span>
+            <select id="dist-filter" class="bg-transparent border-0 py-0 text-label-md text-on-surface focus:ring-0">
+              <option value="all">Any distance</option>
+              <option value="3">Within 3 km</option>
+              <option value="5">Within 5 km</option>
+              <option value="10">Within 10 km</option>
+            </select>
+          </label>
+
+          <p id="results-count" class="text-label-md text-on-surface-variant sm:text-right font-mono tabular-nums">Showing 6 materials</p>
+        </div>
+      </section>
+
+      <!-- Toast Feedback -->
+      <div id="request-toast" class="hidden mb-gutter-lg rounded-lg bg-primary-container text-on-primary-container border border-outline-variant px-gutter-lg py-3 flex items-center justify-between gap-gutter-md">
+        <span id="toast-text" class="text-body-md font-medium">Material requested! Added to Pickup Tracking.</span>
+        <a href="../pickup-tracking/PickupTracking.html" class="text-label-md underline whitespace-nowrap">Track pickup →</a>
+      </div>
+
+      <!-- Listings Grid -->
+      <section id="marketplace-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch"></section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile navigation" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t border-outline-variant px-2 py-1.5 flex items-center justify-around">
+      <a href="../landing/Landing.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant px-2 py-1">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+        <span class="text-label-sm">Home</span>
+      </a>
+      <a href="../list-waste/ListWaste.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant px-2 py-1">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+        <span class="text-label-sm">List</span>
+      </a>
+      <a href="../marketplace/Marketplace.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-primary px-2 py-1">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+        <span class="text-label-sm">Market</span>
+      </a>
+      <a href="../pickup-tracking/PickupTracking.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant px-2 py-1">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
+        <span class="text-label-sm">Track</span>
+      </a>
+      <a href="../impact-dashboard/ImpactDashboard.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant px-2 py-1">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">insights</span>
+        <span class="text-label-sm">Impact</span>
+      </a>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="ba71fc31b32dee28===../../images/mat_hdpe.jpg|||7a328c122c0b3c35===../../images/mat_cardboard.jpg|||110cafd4ca3e0318===../../images/mat_ewaste.jpg|||d1eca0ecd6247f8b===../../images/mat_textile.jpg|||162832c8772cae41===../../images/hero_circular.jpg|||20f375a80d848f18===../../images/hub_planter.jpg">
+    (function () {
+      var roleSelect = document.getElementById('role-switcher');
+      try {
+        var savedRole = localStorage.getItem('recircle_role');
+        if (savedRole) roleSelect.value = savedRole;
+      } catch (e) {}
+      roleSelect.addEventListener('change', function (e) {
+        try { localStorage.setItem('recircle_role', e.target.value); } catch (err) {}
+      });
+
+      var defaultListings = [
+        {
+          id: 'lst_1',
+          title: 'Sorted HDPE Plastic Bottles',
+          type: 'plastic',
+          qty: 42,
+          distance: 1.8,
+          location: 'Greenfield Community College',
+          pickupTime: 'Today, 4:00 PM – 6:00 PM',
+          notes: 'Rinsed, caps removed, baled in reusable crates.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrANoI2hf67cKancXzp3q-2Ye__s2-ACStoQgchQ9EBwlOIAPs_Y9XQ3u95ytn82gdn60huX-c1PPF_mmye_54JnRfF4m_Huxk9RvQk244Cie_8r9RzQ1nrJf-JbAYzmJR3e90X64sfRoi-4VkstAxxNgZW7HA6pj5mY9T2YgT2xoerS8o9mCGKoDFgBCRRf7DTkE-cy1WZ29UtBSbLagEO_ncPbjwfIzxIFFncDsW6wUHo',
+          requested: false
+        },
+        {
+          id: 'lst_2',
+          title: 'Clean Corrugated Cardboard',
+          type: 'paper',
+          qty: 68,
+          distance: 2.4,
+          location: 'Oakridge Organic Market',
+          pickupTime: 'Tomorrow, 9:00 AM – 12:00 PM',
+          notes: 'Flattened dry shipping boxes tied in bundles.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC4vFAJGw514GEcIbHy_lRf1Z3bXrMxbLoiqihzXvYOf7xpyCnEq-6B_lRgqND0RdHiVcJ2kOLeOBl0nEO3x_gbsvu4PTTd7LyQJj4ywIJS5_8GbIcK5dtdh3UTI7GXWfmbiCkprZsNxdaiiC9jWqXTkFhoKgSuDY2gCu25IpzCqYINPth4agJrL_nUPZ_5zec8F84t5x55NnVHZXphoEXNxO4vzartu7l08ckPrXusgwJIoEY2Vw',
+          requested: false
+        },
+        {
+          id: 'lst_3',
+          title: 'Dismantled PCBs & Copper Coils',
+          type: 'ewaste',
+          qty: 14,
+          distance: 4.1,
+          location: 'TechRepair Co-op, Suite 4',
+          pickupTime: 'Tomorrow, 2:00 PM – 5:00 PM',
+          notes: 'Sorted motherboards, copper windings, and heatsinks.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrC6wUdDl8BsEmRhOdOL7OSj3J5pe6ERx1eQH5XNHTVkSwCOTrkUCiezr_-qDCWFqfuzLy365ECWOc_BHglTwZKt-AZC271r68JXPsMGlAxlt0HIb5LtviZaPE6TtgsMbcubzRTBk_7TiWeFYIBBNUKE7Fh8PutTdUyanqP95IeU5PJqtkbyrdMElHqkCNnLKk_elcfJ6JJWiD9F8MO7jHPA1RBXCQ_BHA7KK_Xx60Ow9YsKeA',
+          requested: false
+        },
+        {
+          id: 'lst_4',
+          title: 'Unbleached Cotton & Denim Offcuts',
+          type: 'textile',
+          qty: 31,
+          distance: 2.9,
+          location: 'Loom & Thread Studio',
+          pickupTime: 'Today, 4:00 PM – 6:00 PM',
+          notes: 'Clean natural fiber scraps ideal for acoustic tiles or bags.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDRzrWXMxfeu-y1Gnz1lfBYTgh-Smohnw9_wJWuw3a8XNMQJczbCVH6t-_pcfgmTKggPGW-0uiBfxOnZiD8GDYG8SmpXeyOLQQVKyyAXqyF3p7gZJvelJVYzeQIzYZr9DQPnapbTzRWqarG3xmrhzEIOSSbQXlhoFny-YgORff1duo4Zs75tz2jSd0o6GMPoeNeZO-CYR6JrjLQ0psGSG3JABsyZascEpWcNhN99JAdXYsHr_E',
+          requested: false
+        },
+        {
+          id: 'lst_5',
+          title: 'Food-Grade Aluminum Tins',
+          type: 'metal',
+          qty: 24,
+          distance: 6.5,
+          location: 'Harbor Roasters Cafe',
+          pickupTime: 'Weekend Morning',
+          notes: 'Washed and crushed aluminum cans and coffee tins.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB--9UioGSyPW61l4tzscRvnNnxqFPZn7bdnv6BwpWsed5MyCW4IpIwHnugFvFBn8m-zJFHlRmdCZL1M40GoKNDC4c6UQ5K-7rMbxkNJ9Hr1_frCuSql_N6Ef4M1zC5KwJNVmD7DdrO7cn6IlgRMQDt7lmtp7dow47iby-berQcjU81oKlb_DwkEsuSxhZ09VJ7xpLUCoX_ZyTyVvd9D39d1FcLETDcD3Srzf4YORF4cAdG1UDxjQ',
+          requested: false
+        },
+        {
+          id: 'lst_6',
+          title: 'Spent Espresso Grounds & Chaff',
+          type: 'organic',
+          qty: 55,
+          distance: 1.4,
+          location: 'Cedar Street Bakery',
+          pickupTime: 'Tomorrow, 9:00 AM – 12:00 PM',
+          notes: 'Nitrogen-rich grounds for urban mushroom farming or compost.',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAj9MmrR8s4XMN7Siq1L8JPMcLW9n2lp66heTDVkVnvykK9lZlPLraRP_r1MUCBL0Wk5kWnKabSkR4jObZvpVZnLvGb0OAl4OY8KpHaUFIQcS2AQU_IQJpSN-Ltsi5_cshUXUu-iRvjlba96j8pl6X_HikPkgZupjW7vCMJ9DJdBYzDej47vlwYJ40ohLyLC4cIFqS1BOn7sUuJFhlLTvtrwzMdrdir51-0svG4CEkNafpuaQ',
+          requested: false
+        }
+      ];
+
+      function loadListings() {
+        try {
+          var custom = JSON.parse(localStorage.getItem('recircle_listings') || '[]');
+          var requestedIds = JSON.parse(localStorage.getItem('recircle_requested_ids') || '[]');
+          var merged = custom.concat(defaultListings);
+          return merged.map(function (item) {
+            if (requestedIds.indexOf(item.id) !== -1) item.requested = true;
+            return item;
+          });
+        } catch (e) {
+          return defaultListings;
+        }
+      }
+
+      var listings = loadListings();
+      var activeType = 'all';
+      var activeQty = 'all';
+      var activeDist = 'all';
+
+      var typeLabels = {
+        plastic: 'Plastic',
+        paper: 'Paper',
+        ewaste: 'E-waste',
+        metal: 'Metal',
+        organic: 'Organic',
+        textile: 'Textile'
+      };
+
+      function render() {
+        var filtered = listings.filter(function (item) {
+          if (activeType !== 'all' && item.type !== activeType) return false;
+          if (activeQty === 'small' && item.qty >= 25) return false;
+          if (activeQty === 'medium' && (item.qty < 25 || item.qty > 50)) return false;
+          if (activeQty === 'large' && item.qty <= 50) return false;
+          if (activeDist !== 'all' && item.distance > parseFloat(activeDist)) return false;
+          return true;
+        });
+
+        document.getElementById('results-count').textContent = 'Showing ' + filtered.length + ' material' + (filtered.length === 1 ? '' : 's');
+
+        var grid = document.getElementById('marketplace-grid');
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="col-span-full bg-surface-container-low border border-outline-variant rounded-lg p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">' +
+            '<span class="material-symbols-outlined text-headline-lg text-on-surface-variant">search_off</span>' +
+            '<p class="font-headline text-title-lg text-on-surface">No materials match these filters</p>' +
+            '<p class="text-body-md text-on-surface-variant">Try widening your distance or selecting All categories.</p></div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (item) {
+          var badgeHtml = item.isNew
+            ? '<span class="px-2.5 py-1 rounded-full bg-tertiary-container text-on-tertiary-container text-label-sm">Just listed</span>'
+            : '<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-label-sm">' + (typeLabels[item.type] || item.type) + '</span>';
+
+          var btnHtml = item.requested
+            ? '<button type="button" disabled class="px-gutter-lg py-2.5 rounded-full bg-success-container text-on-success-container text-label-lg cursor-default">Requested ✓</button>'
+            : '<button type="button" data-request-id="' + item.id + '" class="request-btn px-gutter-lg py-2.5 rounded-full bg-primary text-on-primary text-label-lg hover:bg-success transition-colors duration-state-change">Request</button>';
+
+          return '<article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">' +
+            '<div>' +
+              '<div class="relative">' +
+                '<img src="' + item.image + '" alt="' + item.title + '" class="w-full h-44 object-cover">' +
+                '<div class="absolute top-3 left-3 flex items-center gap-1.5">' + badgeHtml + '</div>' +
+              '</div>' +
+              '<div class="p-gutter-lg flex flex-col gap-gutter-sm">' +
+                '<h2 class="font-headline text-title-lg text-on-surface">' + item.title + '</h2>' +
+                '<p class="text-label-md text-on-surface-variant flex items-center gap-1.5">' +
+                  '<span class="material-symbols-outlined text-label-lg" aria-hidden="true">location_on</span>' +
+                  '<span>' + item.location + ' • ' + item.distance + ' km</span>' +
+                '</p>' +
+                '<p class="text-body-md text-on-surface-variant">' + item.notes + '</p>' +
+              '</div>' +
+            '</div>' +
+            '<footer class="px-gutter-lg py-gutter-md bg-surface-container-low border-t border-outline-variant flex items-center justify-between gap-gutter-md">' +
+              '<div>' +
+                '<span class="font-mono text-mono-md text-primary tabular-nums block">' + item.qty + ' kg</span>' +
+                '<span class="text-label-sm text-on-surface-variant">' + item.pickupTime + '</span>' +
+              '</div>' +
+              btnHtml +
+            '</footer>' +
+          '</article>';
+        }).join('');
+
+        document.querySelectorAll('.request-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var id = btn.getAttribute('data-request-id');
+            var target = listings.find(function (l) { return l.id === id; });
+            if (!target) return;
+            target.requested = true;
+            try {
+              var reqIds = JSON.parse(localStorage.getItem('recircle_requested_ids') || '[]');
+              if (reqIds.indexOf(id) === -1) reqIds.push(id);
+              localStorage.setItem('recircle_requested_ids', JSON.stringify(reqIds));
+
+              var pickups = JSON.parse(localStorage.getItem('recircle_pickups') || '[]');
+              pickups.unshift({
+                id: 'pk_' + Date.now(),
+                title: target.title,
+                qty: target.qty,
+                location: target.location,
+                stage: 1,
+                updated: 'Just now'
+              });
+              localStorage.setItem('recircle_pickups', JSON.stringify(pickups));
+            } catch (e) {}
+
+            var toast = document.getElementById('request-toast');
+            document.getElementById('toast-text').textContent = 'Requested "' + target.title + '" (' + target.qty + ' kg). Pickup status updated to Accepted.';
+            toast.classList.remove('hidden');
+            render();
+          });
+        });
+      }
+
+      document.querySelectorAll('.filter-chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeType = btn.getAttribute('data-filter-type');
+          document.querySelectorAll('.filter-chip').forEach(function (c) {
+            if (c === btn) {
+              c.className = 'filter-chip px-4 py-2 rounded-full bg-primary text-on-primary text-label-md transition-colors duration-state-change';
+            } else {
+              c.className = 'filter-chip px-4 py-2 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md hover:bg-surface-container transition-colors duration-state-change';
+            }
+          });
+          render();
+        });
+      });
+
+      document.getElementById('qty-filter').addEventListener('change', function (e) {
+        activeQty = e.target.value;
+        render();
+      });
+
+      document.getElementById('dist-filter').addEventListener('change', function (e) {
+        activeDist = e.target.value;
+        render();
+      });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>
